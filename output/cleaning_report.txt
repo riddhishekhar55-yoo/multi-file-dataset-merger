@@ -1,0 +1,30 @@
+DATASET MERGING AND CLEANING REPORT
+========================================
+
+SOURCE FILES
+salesfeb.csv - 4 rows
+salesjan.csv - 4 rows
+salesmar.csv - 4 rows
+
+DATASET SUMMARY
+Total files: 3
+Total rows: 12
+Total columns: 5
+
+MISSING VALUES
+order_id         0
+customer_name    0
+product          0
+amount           0
+order_date       0
+
+Total missing values: 0
+
+DUPLICATE RECORDS
+Total duplicate rows: 0
+
+OUTPUT FILE
+merged_dataset.csv
+
+NOTE: Missing values and duplicate records
+were detected but have not been removed or filled.

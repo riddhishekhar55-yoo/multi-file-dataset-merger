@@ -1,0 +1,13 @@
+order_id,customer_name,product,amount,order_date
+105,Ankit,Laptop,52000,01/02/2026
+106,Priya,Mouse,600,02/02/2026
+107,Rahul,Keyboard,1500,03/02/2026
+104,Rahul,Monitor,12000,04/01/2026
+101,Rahul,Laptop,50000,01-01-2026
+102,Aman,Mouse,500,02-01-2026
+103,Priya,Keyboard,1500,03-01-2026
+104,Rahul,Monitor,12000,04-01-2026
+108,Neha,Laptop,55000,2026-03-01
+109,Aman,Mouse,550,2026-03-02
+110,Priya,Keyboard,1600,2026-03-03
+111,Ankit,Monitor,13000,2026-03-04
